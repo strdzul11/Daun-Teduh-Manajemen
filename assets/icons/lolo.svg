@@ -1,0 +1,34 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN"
+"http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg version="1.0"
+xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 1356.000000 610.000000" preserveAspectRatio="xMidYMid meet">
+
+<g transform="translate(0.000000,610.000000) scale(0.100000,-0.100000)" stroke="none">
+
+<g transform="translate(6551.5, 3178.5)">
+<animateTransform
+attributeName="transform"
+type="rotate"
+from="0 0 0"
+to="360 0 0"
+dur="3s"
+repeatCount="indefinite"/>
+
+<path d="M161.5 291.5 c-74 -11 -175 -61 -226 -113 -51 -50 -82 -95 -74 -103 3
+-4 44 -9 92 -11 69 -5 89 -3 103 10 88 80 266 74 355 -11 25 -24 38 -28 114
+-32 47 -3 87 -2 90 3 9 15 -53 110 -97 149 -99 88 -228 127 -357 108z"/>
+<path d="M-161.5 -103.5 c-4 -43 -6 -79 -5 -81 4 -3 527 -34 585 -34 l52 0 6 55
+c14 107 28 100 -227 113 -123 7 -264 15 -314 19 l-91 6 -6 -78z">
+<animate
+attributeName="opacity"
+values="1;0;0;1"
+dur="3s"
+repeatCount="indefinite"/>
+</path>
+<path d="M-161.5 -291.5 c0 -23 48 -96 90 -138 152 -152 399 -164 571 -28 40 31
+105 116 96 125 -2 3 -42 7 -88 11 -82 5 -85 5 -138 -28 -46 -29 -65 -34 -126
+-37 -83 -5 -137 14 -196 66 -32 28 -41 31 -122 34 -48 2 -87 -1 -87 -5z"/>
+</g>
+</g>
+</svg>
